@@ -73,7 +73,7 @@ services:
 
 - Make sure the "music-api" port number matches the port number in the UI configuration file, created in the previous step
 - Make sure the "music-ui" port number, 8087 in this example, is an unused port on the local machine
-- This assumes that the key and configuration files are in the local folder C:\MusicCatalogue
+- The example assumes that the key and configuration files are in the local folder C:\MusicCatalogue
 - This should be changed as appropriate
 - To start the application, open a terminal window, change to the folder and run the following command:
 
