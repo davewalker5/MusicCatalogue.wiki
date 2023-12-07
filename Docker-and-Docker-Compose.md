@@ -45,7 +45,8 @@
 
 ## Create the Docker Compose file
 
-- The following is an example Docker Compose file that can be used to run the Music Catalogue service and UI from the published Docker images:
+- The following is an example Docker Compose file that can be used to run the Music Catalogue service and UI from the published Docker images
+- It should be saved as "docker-compose.yml" in the folder containing the other files, created in the previous steps
 
 ```yaml
 version: "3.7"
@@ -64,11 +65,14 @@ services:
     container_name: musiccatalogueservice
     image: davewalker5/musiccatalogueapisqlite:latest
     restart: always
+    ports:
+      - "8098:80"
     volumes:
       - C:\MusicCatalogue\:/var/opt/musiccatalogue.api-1.24.0.0/
 ```
 
-- Make sure the port number matches the port number in the UI configuration file created in the previous step
+- Make sure the "music-api" port number matches the port number in the UI configuration file, created in the previous step
+- Make sure the "music-ui" port number, 8087 in this example, is an unused port on the local machine
 - This assumes that the key and configuration files are in the local folder C:\MusicCatalogue
 - This should be changed as appropriate
 - To start the application, open a terminal window, change to the folder and run the following command:
@@ -88,6 +92,13 @@ C:\MusicCatalogue>docker compose --project-directory . up -d
  ✔ Container musiccatalogueservice  Started                                                                                                                                    0.1s
 ```
 
+- With the application running, browsing to the following URL should show the login page:
+
+```
+http://localhost:8087
+```
+
+- Replace the port number, 8087, with the port used for the "music-ui" in the Docker Compose file
 - To stop the application, from the same folder run the following command:
 
 ```bash
