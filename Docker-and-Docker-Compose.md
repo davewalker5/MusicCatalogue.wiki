@@ -64,12 +64,11 @@ services:
     container_name: musiccatalogueservice
     image: davewalker5/musiccatalogueapisqlite:latest
     restart: always
-    ports:
-      - "8098:80"
     volumes:
       - C:\MusicCatalogue\:/var/opt/musiccatalogue.api-1.24.0.0/
 ```
 
+- Make sure the port number matches the port number in the UI configuration file created in the previous step
 - This assumes that the key and configuration files are in the local folder C:\MusicCatalogue
 - This should be changed as appropriate
 - To start the application, open a terminal window, change to the folder and run the following command:
