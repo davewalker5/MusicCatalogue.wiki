@@ -1,6 +1,4 @@
-## The Console Lookup Tool
-
-### Overview
+## Overview
 
 - The console application provides a simple command line interface for:
   - Looking up albums one at a time, given an artist and album title
@@ -10,12 +8,12 @@
 - Consequently, searching for an album that's not currently in the catalogue will add it to the local database
 - The console application doesn't use the web service (see below) and can be used standalone
 
-### Configuration
+## Configuration
 
 - The console application uses an "appsettings.json" file to hold configuration settings
 - It's described in the "Application Configuration File" section, below
 
-### Command Line Options
+## Command Line Options
 
 - The following command line arguments are supported:
 
@@ -42,7 +40,7 @@
 | xlsx      | Excel workbook  |
 | csv       | CSV file        |
 
-### CSV File Format
+## CSV File Format
 
 - The first row in the CSV file is expected to contain headers and is ignored
 - Durations should be specified in MM:SS format, e.g. "03:10" for 3 minutes and 10 seconds
@@ -55,7 +53,7 @@ George Harrison,All Things Must Pass,Rock & Roll,1970,https://www.theaudiodb.com
 
 - Exports include all albums in both the main catalogue and the wish list
 
-### Example - Album Lookup
+## Example - Album Lookup
 
 - The following command will look-up the album "Blue Train" by John Coltrane
 - In this example, if the album isn't stored locally and is looked up using the external APIs (see below) the results will be stored in the main cataloge
