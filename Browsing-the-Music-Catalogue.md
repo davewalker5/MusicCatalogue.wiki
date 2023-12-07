@@ -1,6 +1,6 @@
 ## Main Catalogue
 
-- After logging in, the "Artists" page is displayed, listing the artists currently in the database
+- After logging in to the UI, the "Artists" page is displayed, listing the artists currently in the database
 - This acts as the home page for the site and clicking on the "Music > Artists" menu item or the site logo navigates back to it
 
 <img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/artist-list.png" alt="Artist List" width="600">
