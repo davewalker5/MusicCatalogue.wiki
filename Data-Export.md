@@ -1,5 +1,3 @@
-## Data Export
-
 - To export the music catalogue, click on the "Export" menu bar item:
 
 <img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/catalogue-export.png" alt="Music Catalogue Export" width="600">
