@@ -63,7 +63,7 @@ services:
     ports:
       - "8087:3000"
     volumes:
-      - C:\MusicCatalogue\ui-config.json:/opt/musiccatalogue.ui-1.28.0.0/config.json
+      - C:\MusicCatalogue\ui-config.json:/opt/musiccatalogue.ui-1.29.0.0/config.json
 
   music-api:
     container_name: musiccatalogueservice
@@ -72,7 +72,7 @@ services:
     ports:
       - "8098:80"
     volumes:
-      - C:\MusicCatalogue\:/var/opt/musiccatalogue.api-1.24.0.0/
+      - C:\MusicCatalogue\:/var/opt/musiccatalogue.api-1.25.0.0/
 ```
 
 - Make sure the "music-api" port number matches the port number in the UI configuration file, created in the previous step
