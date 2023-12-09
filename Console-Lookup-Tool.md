@@ -17,23 +17,30 @@
 
 - The following command line arguments are supported:
 
-| Option   | Short Name | Required Values                   | Comments                                                                    |
-| -------- | ---------- | --------------------------------- | --------------------------------------------------------------------------- |
-| --lookup | -l         | Artist name, album title, target  | Performs an album lookup                                                    |
-| --import | -i         | CSV file path                     | Import data from the specified CSV file                                     |
-| --export | -e         | "equipment" or "music", file path | Export the equipment register or the music collection to the specified file |
+| Option   | Short Name | Required Values                  | Comments                                |
+| -------- | ---------- | -------------------------------- | --------------------------------------- |
+| --lookup | -l         | Artist name, album title, target | Performs an album lookup                |
+| --import | -i         | CSV file path                    | Import data from the specified CSV file |
+| --export | -e         | source, file path                | Export data to the specified file       |
 
 - For album lookups
   - It is recommended that the artist name and album title are both double-quoted
   - This is mandatory if either contains spaces
-  - The target determines whether the album is tagged as being in the wish list or the main catalogue:
+  - The "target" determines whether the album is tagged as being in the wish list or the main catalogue:
 
 | Value     | Target                                 |
 | --------- | -------------------------------------- |
 | wishlist  | Store new albums in the wish list      |
 | catalogue | Store new albums in the main catalogue |
 
-- For data exports, the exported format is based on the file extension for the supplied file path:
+- For data exports, the "source" determines what data is exported:
+
+| Value     | Exports                                              |
+| --------- | ---------------------------------------------------- |
+| music     | The music catalogue (main catalogue and wish list)   |
+| equipment | The equipment register (main register and wish list) |
+
+- Also for data exports, the exported format is based on the file extension for the supplied file path:
 
 | Extension | Exported format |
 | --------- | --------------- |
