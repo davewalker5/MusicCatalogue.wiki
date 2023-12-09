@@ -17,11 +17,11 @@
 
 - The following command line arguments are supported:
 
-| Option   | Short Name | Required Values                  | Comments                                    |
-| -------- | ---------- | -------------------------------- | ------------------------------------------- |
-| --lookup | -l         | Artist name, album title, target | Performs an album lookup                    |
-| --import | -i         | CSV file path                    | Import data from the specified CSV file     |
-| --export | -e         | File path                        | Export the collection to the specified file |
+| Option   | Short Name | Required Values                  | Comments                                |
+| -------- | ---------- | -------------------------------- | --------------------------------------- | ------------------------------------------- |
+| --lookup | -l         | Artist name, album title, target | Performs an album lookup                |
+| --import | -i         | CSV file path                    | Import data from the specified CSV file |
+| --export | -e         | equipment                        | music, File path                        | Export the collection to the specified file |
 
 - For album lookups
   - It is recommended that the artist name and album title are both double-quoted
