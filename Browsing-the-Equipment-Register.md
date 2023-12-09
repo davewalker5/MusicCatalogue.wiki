@@ -26,7 +26,7 @@
 - The only difference is that the "hearts" icon on each is replaced with a vinyl record icon
 - Clicking on this moves the equipment record from the wish list to the main register
 
-### Equipment Types
+## Equipment Types
 
 - To view a list of equipment types in the database, click on the "Equipment > Equipment Types" menu item
 - A page listing the equipment types in the database is displayed:
@@ -40,7 +40,7 @@
 
 <img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/equipment-type-editor.png" alt="Equipment Type Editor" width="600">
 
-### Manufacturers
+## Manufacturers
 
 - To view a list of manufacturers in the database, click on the "Equipment > Manufacturers" menu item
 - A page listing the manufacturers in the database is displayed:
