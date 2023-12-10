@@ -31,5 +31,5 @@
 ## Login
 
 - On browing to the application, the login dialog is displayed, prompting for a username and password
-- This authenticates with the web service (see below), so a valid login in the local database is required
+- This authenticates with the web service, so a valid login in the local database is required
 - Instructions on adding a user to the database are given in the "Database Users" section of the Wiki
