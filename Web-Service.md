@@ -4,9 +4,9 @@
   - Authenticating registered users
   - Retrieving artist details from the local database
   - Retrieving album and track details from the local database
-  - Looking up albums via the external APIs (see below)
+  - Looking up albums via the external APIs
   - Managing retailers and purchase details
-- The external lookup uses the "album lookup" algorithm described under "Album Lookup", below
+- The external lookup uses the "album lookup" algorithm described under "Album Lookup"
 - Swagger documentation exposed at:
 
 ```
@@ -18,7 +18,7 @@
 ## Configuration
 
 - The web service uses an "appsettings.json" file to hold configuration settings
-- It's described in the "Application Configuration File" section, below
+- It's described in the "Application Configuration File" section
 
 ## Authentication
 
