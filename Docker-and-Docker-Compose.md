@@ -1,5 +1,10 @@
 ## Overview
 
+The Music Catalogue API and UI are available as Docker container images. Please see the following Docker Hub repositories for more information:
+
+- [musiccatalogueapisqlite](https://hub.docker.com/r/davewalker5/musiccatalogueapisqlite)
+- [musiccatalogueui](https://hub.docker.com/r/davewalker5/musiccatalogueui)
+
 - To run the Music Catalogue UI and the associated Web Service in Docker:
   - Create a folder to contain the key files, UI configuration file, database and Docker Compose file
   - Create a database in that folder using the instructions in the "SQLite Database" section
