@@ -5,13 +5,15 @@ The Music Catalogue API and UI are available as Docker container images. Please 
 - [musiccatalogueapisqlite](https://hub.docker.com/r/davewalker5/musiccatalogueapisqlite)
 - [musiccatalogueui](https://hub.docker.com/r/davewalker5/musiccatalogueui)
 
-- To run the Music Catalogue UI and the associated Web Service in Docker:
-  - Create a folder to contain the key files, UI configuration file, database and Docker Compose file
-  - Create a database in that folder using the instructions in the "SQLite Database" section
-  - Create a user in the database using the instructions in the "Web Service" section
-  - Create the key files, UI configuration file and Docker Compose file in that folder, as described below
-  - Create an "Export" folder and an "Export\Reports" folder to hold exported data files
-- When completed, the folder structure should look as follows:
+To run the Music Catalogue UI and the associated Web Service in Docker:
+
+- Create a folder to contain the key files, UI configuration file, database and Docker Compose file
+- Create a database in that folder using the instructions in the "SQLite Database" section
+- Create a user in the database using the instructions in the "Web Service" section
+- Create the key files, UI configuration file and Docker Compose file in that folder, as described below
+- Create an "Export" folder and an "Export\Reports" folder to hold exported data files
+
+When completed, the folder structure should look as follows:
 
 <img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/music-catalogue-folder.png" alt="Music Catalogue Folder" width="600">
 
