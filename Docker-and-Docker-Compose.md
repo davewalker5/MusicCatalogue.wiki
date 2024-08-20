@@ -1,5 +1,8 @@
 ## Overview
 
+> [!NOTE]
+> In principle, it should be possible to run the REST API on any port, as described below, but in the current release it may be necessary to leave it on the default port of 8098
+
 The Music Catalogue API and UI are available as Docker container images. Please see the following Docker Hub repositories for more information:
 
 - [musiccatalogueapisqlite](https://hub.docker.com/r/davewalker5/musiccatalogueapisqlite)
