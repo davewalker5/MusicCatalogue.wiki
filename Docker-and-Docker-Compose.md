@@ -60,8 +60,6 @@ When completed, the folder structure should look as follows:
 - It should be saved as "docker-compose.yml" in the folder containing the other files, created in the previous steps
 
 ```yaml
-version: "3.7"
-
 services:
   music-ui:
     container_name: musiccatalogueui
@@ -70,7 +68,7 @@ services:
     ports:
       - "8087:3000"
     volumes:
-      - C:\MusicCatalogue\ui-config.json:/opt/musiccatalogue.ui-1.29.0.0/config.json
+      - C:\MusicCatalogue\ui-config.json:/opt/musiccatalogue.ui/config.json
 
   music-api:
     container_name: musiccatalogueservice
@@ -79,7 +77,7 @@ services:
     ports:
       - "8098:80"
     volumes:
-      - C:\MusicCatalogue\:/var/opt/musiccatalogue.api-1.25.0.0/
+      - C:\MusicCatalogue\:/var/opt/musiccatalogue.api/
 ```
 
 - Make sure the "music-api" port number matches the port number in the UI configuration file, created in the previous step
