@@ -67,6 +67,7 @@ services:
   music-ui:
     container_name: musiccatalogueui
     image: davewalker5/musiccatalogueui:latest
+    platform: linux/amd64
     restart: always
     ports:
       - "8087:3000"
@@ -76,6 +77,7 @@ services:
   music-api:
     container_name: musiccatalogueservice
     image: davewalker5/musiccatalogueapisqlite:latest
+    platform: linux/amd64
     restart: always
     ports:
       - "8098:80"
