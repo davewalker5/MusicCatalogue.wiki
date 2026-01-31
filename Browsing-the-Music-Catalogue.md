@@ -80,21 +80,6 @@
 - The album picker uses the closest artist search to select a set of albums matching criteria specified by the user
 - Genre and mood are optional and setting one of the style parameters to 0 excludes it from the search
 
-## Browsing By Genre
-
-- To browse by genre, click on the "Music > Genres" menu item
-- A page listing the genres derived from all albums in the //main catalogue// is displayed
-
-<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/genre-list.png" alt="Genre List" width="600">
-
-- As the mouse pointer is moved up and down the table, the current row is highlighted
-- Clicking on the trash icon will prompt for confirmation then delete the genre, provided there are no albums associated with it
-- Clicking on the edit icon will open the genre editor to set the properties of the genre:
-
-<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/genre-editor.png" alt="Genre Editor" width="600">
-
-- Clicking on a row opens the artist list for the genre shown in that row
-
 ## The Wish List
 
 - To view the wish list, click on the "Music > Wish List" menu item
@@ -108,4 +93,3 @@
 - Clicking on the trash icon prompts for confirmation and, if confirmed, deletes the album shown in that row along with the associated tracks
 - Clicking on the vinyl record icon moves the album from the wish list to the main catalogue then refreshes the album list
 - Clicking on the money icon opens the purchase details page and allows the price and a potential retailer to be set, but not the purchase date
-- 
