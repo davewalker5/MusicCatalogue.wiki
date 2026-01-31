@@ -12,8 +12,10 @@
 - Clicking on the trash icon prompts for confirmation and, if confirmed, deletes the artist shown in that row provided they do not have any albums associated with them
 - Clicking on the "Edit" icon opens the artist editor to edit the artist properties:
 
-<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/artist-editor.png" alt="Track List" width="600">
+<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/artist-editor.png" alt="Artist Editor" width="600">
 
+- The style properties (energy, intimacy and warmth) support the "Closest Artist" and "Album Picker" functionality
+- The "Vocal Presence" and "Ensemble Type" properties give the typical context for a performance by the artist
 - Clicking on the "Add" button at the bottom of the artist list will open a blank artist editor to add and save a new artist
 - Clicking on a row opens the album list for the artist shown in that row:
 
@@ -44,6 +46,40 @@
 
 - Clicking on the "Add" button at the bottom of the track list will open a blank track editor to add and save a new track
 
+## Artist Mood Editor
+
+<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/artist-list.png" alt="Artist List" width="600">
+
+- In addition to the style properties discussed above, artists may be associated with one or more "moods"
+- To edit the associations for an artist, click on the "theatre" icon in the artist list to open the Artist Mood Editor
+
+<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/artist-mood-editor.png" alt="Artist Mood Editor" width="600">
+
+- Changes to the associations are saved automatically as each mood is checked or unchecked
+- To edit the list of available moods, select "Moods" from the "Music" menu:
+
+<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/mood-list.png" alt="Mood List" width="600">
+
+- Clicking on the trash icon will prompt for confirmation then delete the mood, provided there are no artists associated with it
+- Clicking on the edit icon will open the mood editor to set the properties of the mood:
+
+<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/mood-editor.png" alt="Genre Editor" width="600">
+
+## Closest Artist Search
+
+<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/artist-list.png" alt="Artist List" width="600">
+
+- In the artist list, clicking on the "target" icon will search for artists closest to the one selected based on the artist style parameters and mood associations
+
+<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/closest-artists.png" alt="Closest Artists" width="600">
+
+## Album Picker
+
+<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/album-picker.png" alt="Album Picker" width="600">
+
+- The album picker uses the closest artist search to select a set of albums matching criteria specified by the user
+- Genre and mood are optional and setting one of the style parameters to 0 excludes it from the search
+
 ## Browsing By Genre
 
 - To browse by genre, click on the "Music > Genres" menu item
@@ -52,6 +88,11 @@
 <img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/genre-list.png" alt="Genre List" width="600">
 
 - As the mouse pointer is moved up and down the table, the current row is highlighted
+- Clicking on the trash icon will prompt for confirmation then delete the genre, provided there are no albums associated with it
+- Clicking on the edit icon will open the genre editor to set the properties of the genre:
+
+<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/genre-editor.png" alt="Genre Editor" width="600">
+
 - Clicking on a row opens the artist list for the genre shown in that row
 
 ## The Wish List
@@ -67,27 +108,4 @@
 - Clicking on the trash icon prompts for confirmation and, if confirmed, deletes the album shown in that row along with the associated tracks
 - Clicking on the vinyl record icon moves the album from the wish list to the main catalogue then refreshes the album list
 - Clicking on the money icon opens the purchase details page and allows the price and a potential retailer to be set, but not the purchase date
-
-## The Retailers List
-
-- To view a list of retailers in the database, click on the "Music > Retailers" menu item
-- A page listing the retailers in the database is displayed:
-
-<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/retailer-list.png" alt="Retailers List" width="600">
-
-- Clicking on the trash can icon in a row will prompt for confirmation and then attempt to delete the retailer on the selected row
-- Retailers that are currently "in use" (associated with an album) cannot be deleted and attempting to delete them will result in an error message being displayed
-- Clicking on the "Add" button opens the retailer details editing page (see below) to add a new retailer
-- Clicking on the edit icon in a row navigates to the retailer details editing page for that retailer (see below)
-- Clicking on a row in the table navigates to the details viewing page for that retailer:
-
-<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/retailer-details.png" alt="Retailer Details" width="600">
-
-- The map is only displayed if:
-  - Latitude and longitude are set against the retailer's record in the database
-  - The UI configuration file contains an API key for Google Maps
-- To edit the details for the current retailer, click on the "Edit" button to go to the retailer details editing page:
-
-<img src="https://github.com/davewalker5/MusicCatalogue/blob/main/diagrams/retailer-editor.png" alt="Retailer Details" width="600">
-
-- Clicking on the globe icon next to the postcode entry will geocode the current address and populate the latitude and longitude with the results
+- 
